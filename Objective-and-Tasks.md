@@ -1,7 +1,7 @@
 #  Case Study: The Grounding of Go First (Go Air)
 
 ###  Project Objective
-This repository hosts a 2,000-word comprehensive analysis of the operational collapse of Go First (formerly Go Air)[cite: 221, 281]. The study investigates how the airline became a "technological casualty" due to the systemic failure of Pratt & Whitney (P&W) PW1100G-JM Geared Turbofan (GTF) engines.
+This repository hosts a 2,000-word comprehensive analysis of the operational collapse of Go First (formerly Go Air). The study investigates how the airline became a "technological casualty" due to the systemic failure of Pratt & Whitney (P&W) PW1100G-JM Geared Turbofan (GTF) engines.
 
 ###  Key Research Pillars
 The study evaluates the intersection of aggressive airline expansion and technical engine reliability through the following lenses:
