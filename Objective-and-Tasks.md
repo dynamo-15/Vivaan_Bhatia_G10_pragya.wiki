@@ -12,7 +12,7 @@ The study evaluates the intersection of aggressive airline expansion and technic
 * [cite_start]**Cross-Platform Comparison:** Contrasting the high failure rates of the Airbus A320neo with the relatively successful performance of the same engine architecture on the **Embraer E2** platform[cite: 226, 266, 288].
 * [cite_start]**Systemic Grounding & Insolvency:** Quantifying the "death spiral" where grounding over 50% of the fleet led to $1.3 billion in lost revenue and eventual voluntary bankruptcy in May 2023[cite: 225, 264, 324, 325].
 
-### 🛠️ Suggested Repository Structure
+###  Suggested Repository Structure
 To maintain clarity for readers, the project is organized as follows:
 * [cite_start]`/docs`: Final 2,000-word manuscript and executive summary[cite: 238].
 * [cite_start]`/data`: Grounding statistics, fleet induction timelines, and financial impact tables[cite: 238].
