@@ -1,1 +1,7 @@
-Welcome to the Vivaan_Bhatia_G10_pragya wiki!
+Welcome to the Vivaan Bhatia G10
+
+[[Introduction]]
+
+[[]]
+
+[[]]
