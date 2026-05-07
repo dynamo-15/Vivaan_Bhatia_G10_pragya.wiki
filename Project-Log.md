@@ -2,6 +2,9 @@
 
 ### Recent Activity
 
+* **07-05-2026** | **2:02 PM**
+    **Lunch Break**
+    
 * **07-05-2026** | **2:00 PM**
     * **Activity:** Added references to Mendeley collection.
     * **Details:** Added the following PDFs as references on the newly made Mendeley collection:
