@@ -1,4 +1,4 @@
-# 10-Day Project Roadmap: Go First Case Study
+# 10-Day Project Roadmap Status
 
 This roadmap outlines the research, analysis, and publication phases for the 2,000-word case study on the Pratt & Whitney engine failures.
 
