@@ -1,2 +1,2 @@
-Welcome to the Vivaan Bhatia G10
+Welcome to the Vivaan_Bhatia_G10_pragya repository.
 
