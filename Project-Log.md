@@ -3,7 +3,7 @@
 ### Recent Activity
 
 * **07-05-2026** | **2:02 PM**
-    **Lunch Break**
+    * **Lunch Break**
     
 * **07-05-2026** | **2:00 PM**
     * **Activity:** Added references to Mendeley collection.
