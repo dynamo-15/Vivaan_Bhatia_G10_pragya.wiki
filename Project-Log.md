@@ -3,6 +3,16 @@
 ### Recent Activity
 
 * **07-05-2026** | **1:34 PM**
+    * **Activity:** Added references to Mendeley collection.
+    * **Details:** Added the following PDFs as references on the newly made Mendeley collection:
+        *https://aaib.gov.in/Reports/2020/SeriousIncident/Final%20Investigation%20Report%20VT-WGC%20accepted%20copy.pdf
+        *https://theflyingengineer.com/flightdeck/pw1100g-gtf/
+        *https://crankyflier.com/2023/09/26/the-problem-with-pratt-whitneys-pw1100g-engines-on-the-a320neo-family/
+
+        *https://www.opindia.com/2023/05/read-how-a-faulty-pratt-whitney-engine-is-causing-the-collapse-go-first-airline/#google_vignette
+
+
+* **07-05-2026** | **1:34 PM**
     * **Activity:** Creation of Mendeley account.
     * **Details:** Created an account on Mendeley and added a collection pertaining to the Go Air case study.
 
