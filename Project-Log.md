@@ -2,6 +2,14 @@
 
 ### Recent Activity
 
+* **11-05-2026** | **3:40 AM**
+    * **Activity:** Work Complete.
+    * **Details:** Completed analysis of how Indian conditions further affected the PW1100G-JM engine.
+
+* **11-05-2026** | **1:15 PM**
+    * **Activity:** Creation  of Intern Availability Table.
+    * **Details:** Created a table to track availability of interns for the offline session.
+
 * **11-05-2026** | **11:18 AM**
     * **Activity:** Assistance regarding GitHub account creation.
     * **Details:** Assisted @optimusprime803 in the creation of their repository pages.
