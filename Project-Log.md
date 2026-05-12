@@ -2,6 +2,24 @@
 
 ### Recent Activity
 
+* **12-05-2026** | **3:05 PM**
+    * **Activity:** Logging off
+    * **Details:** Logging Off for the day.
+
+* **12-05-2026** | **3:00 PM**
+    * **Activity:** Completed Some Of Following Day's Work
+    * **Details:** Started researching the format of a case study and how to structure my report. .
+
+* **12-05-2026** | **2:30 PM**
+    * **Activity:** Completed Day's Work
+    * **Details:** Completed Scheduled work for 12-05-26.
+
+* **12-05-2026** | **2:00 PM**
+    * **Lunch Break Over**
+
+* **12-05-2026** | **1:30 PM**
+    * **Lunch Break**
+
 * **12-05-2026** | **11:00 AM**
     * **Activity:** Logging in
     * **Details:** Starting work for the day.
