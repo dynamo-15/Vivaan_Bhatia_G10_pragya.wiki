@@ -2,6 +2,10 @@
 
 ### Recent Activity
 
+* **13-05-2026** | **10:30 AM**
+    * **Activity:** Logging in
+    * **Details:** Starting work for the day.
+
 * **12-05-2026** | **3:05 PM**
     * **Activity:** Logging off
     * **Details:** Logging Off for the day.
