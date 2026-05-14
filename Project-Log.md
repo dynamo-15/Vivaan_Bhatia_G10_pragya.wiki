@@ -2,6 +2,32 @@
 
 ### Recent Activity
 
+* **14-05-2026** | **2:45 PM**
+    * **Activity:** Refining Draft
+    * **Details:** Elaborating upon and detailing the case study draft.
+
+* **14-05-2026** | **2:30 PM**
+    * **Lunch Break Over**
+
+* **14-05-2026** | **2:00 PM**
+    * **Lunch Break**
+
+* **14-05-2026** | **12:00 PM**
+    * **Activity:** Logging in
+    * **Details:** Starting work for the day.
+
+* **13-05-2026** | **4:00 PM**
+    * **Activity:** Logging off
+    * **Details:** Completed work for the day, logging off.
+
+* **13-05-2026** | **3:30 PM**
+    * **Activity:** Completed Meeting
+    * **Details:** Completed meeting with other interns and sir.
+
+* **13-05-2026** | **2:00 PM**
+    * **Activity:** Completed rough draft
+    * **Details:** Completed a short rough draft with required structure.
+
 * **13-05-2026** | **10:30 AM**
     * **Activity:** Logging in
     * **Details:** Starting work for the day.
